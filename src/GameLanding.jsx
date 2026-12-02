@@ -447,9 +447,11 @@ function InfoBlocks() {
 
         <div className="relative min-h-[420px]">
           <img
-            src="/media/Group 94.png"
-            alt="Spaceship"
-            className="absolute right-0 top-0 w-full max-w-[720px] object-contain"
+            src="/media/new_ship/04_tactical_pause.gif"
+            alt="Tactical pause gameplay"
+            className="absolute right-0 top-0 w-full max-w-[720px] rounded-[32px] border border-white/25 object-contain"
+            loading="lazy"
+            decoding="async"
           />
         </div>
       </div>
@@ -476,15 +478,26 @@ function GameplayBlock() {
             </p>
           </div>
 
-          {/* корабль */}
-          <img
-            src="/media/image 82.png"
-            alt="Spaceship"
-            className="pointer-events-none absolute left-1/2 top-[52%] z-10 w-[110%] max-w-[1200px] -translate-x-1/2 -translate-y-1/2 object-contain"
-          />
+          {/* Корабль слева и GIF справа */}
+          <div className="relative z-10 mt-10 grid grid-cols-1 items-center gap-8 md:grid-cols-[49.5%_minmax(0,1fr)] md:gap-10">
+            <img
+              src="/media/new_ship/attacker.png"
+              alt="Spaceship"
+              className="pointer-events-none h-auto w-[49.5%] max-w-[540px] justify-self-start object-contain md:w-full"
+            />
+            <div className="overflow-hidden rounded-[32px] border border-white/25 bg-white/[0.04]">
+              <img
+                src="/media/new_ship/07_explosion.gif"
+                alt="Explosion gameplay"
+                className="block h-auto w-full"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
 
           {/* нижние тексты */}
-          <div className="relative z-20 mt-[330px] grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-20">
+          <div className="relative z-20 mt-10 grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-20">
             <div>
               <h3 className="text-3xl font-bold leading-tight text-white md:text-4xl">
                 Moral<br />
@@ -751,32 +764,30 @@ function FAQ() {
         visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-3"
       }`}
     >
-      <div className="relative mx-auto min-h-[620px] max-w-7xl px-6">
-        <div className="absolute right-[-40px] top-1/2 z-0 -translate-y-1/2">
-  <img
-    src="/media/image 84.png"
-    alt="Spaceship"
-    className="w-[760px] max-w-none object-contain"
-  />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute bottom-4 left-1/2 top-[22px] w-[calc(100%-2rem)] max-w-[1340px] -translate-x-1/2 overflow-hidden sm:w-[calc(100%-100px)]"
+      >
+        <img
+          src="/media/new_ship/captain_bridge_interior_concept.jpg"
+          alt=""
+          className="h-full w-full object-cover object-center"
+        />
+      </div>
 
-  {/* размытие краёв */}
-  <div className="pointer-events-none absolute inset-0 rounded-[40px] bg-gradient-to-r from-[#0B0F16] via-transparent to-[#0B0F16]" />
-
-  <div className="pointer-events-none absolute inset-0 rounded-[40px] bg-gradient-to-b from-[#0B0F16] via-transparent to-[#0B0F16]" />
-</div>
-
-        <div className="relative z-10 w-[440px] rounded-[34px] border border-white/35 bg-white/[0.06] px-8 py-8 backdrop-blur-xl">
+      <div className="relative mx-auto flex min-h-[620px] max-w-7xl items-center justify-center px-6 md:grid md:grid-cols-[minmax(0,2.4fr)_440px_minmax(0,1fr)]">
+        <div className="relative z-10 w-full max-w-[440px] rounded-[34px] border border-white/35 bg-white/[0.06] p-6 backdrop-blur-xl sm:p-8 md:col-start-2">
           <h2 className="text-5xl font-bold text-white">FAQ</h2>
 
           <div className="mt-8 space-y-7">
             {faqs.map((f, i) => (
               <div key={i} className="space-y-3">
-                <div className="relative w-[260px] rounded-md bg-[#8BC4E0] px-5 py-3 text-[13px] text-[#0B0F16]">
+                <div className="relative w-full max-w-[260px] rounded-md bg-[#8BC4E0] px-5 py-3 text-[13px] text-[#0B0F16]">
                   {f.q}
                   <div className="absolute -bottom-3 left-0 h-0 w-0 border-r-[18px] border-t-[16px] border-r-transparent border-t-[#8BC4E0]" />
                 </div>
 
-                <div className="relative ml-auto w-[260px] rounded-md bg-[#95D0AA] px-5 py-3 text-[13px] text-[#0B0F16]">
+                <div className="relative ml-auto w-full max-w-[260px] rounded-md bg-[#95D0AA] px-5 py-3 text-[13px] text-[#0B0F16]">
                   {f.a}
                   <div className="absolute -bottom-3 right-0 h-0 w-0 border-l-[18px] border-t-[16px] border-l-transparent border-t-[#95D0AA]" />
                 </div>
