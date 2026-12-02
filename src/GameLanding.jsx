@@ -606,7 +606,7 @@ function About() {
     { name: "Simon Shcherbyna", role: "3D Lead", img: "/media/Ellipse 32.png" },
     { name: "Artem Stihin", role: "3D Artist", img: "/media/Ellipse 13.png" },
     { name: "Artyom Alshevsky", role: "3D Artist", img: "/media/Ellipse 22.png" },
-    { name: "Sergei Chirko", role: "3D Artist" },
+    { name: "Sergei Chirko", role: "3D Artist", img: "/media/sergei_сhirko.png" },
     { name: "Vladislav Kiselev", role: "3D artist texture", img: "/media/Ellipse 5.png" },
     { name: "Daniil Yuminov", role: "Art Director", img: "/media/Ellipse 10.png" },
     { name: "Viacheslav Grigorenko", role: "2D Lead / UI/UX Designer", img: "/media/Ellipse 11.png" },
@@ -616,7 +616,6 @@ function About() {
     { name: "Anton Zarubin", role: "Technical Artist", img: "/media/Ellipse 2.png" },
     { name: "Sergey Dolzhenko", role: "Cinematic 3D Artist / VFX / Rigger", img: "/media/Ellipse 23.png" },
     { name: "Vladyslav Synookyi", role: "Sound Designer", img: "/media/Ellipse 34.png" },
-    { name: "Vadym Yaroshenko", role: "VFX Artist" },
   ];
 
   return (
