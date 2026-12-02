@@ -423,7 +423,7 @@ function SocialButtons() {
 
 function InfoBlocks() {
   return (
-    <section className="relative overflow-hidden bg-[#0B0F16] py-24">
+    <section className="relative overflow-hidden bg-[#0B0F16] py-12 md:py-24">
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-6 md:grid-cols-[0.9fr_1.1fr]">
         <div className="relative z-10 max-w-[560px]">
           <div>
@@ -445,11 +445,11 @@ function InfoBlocks() {
           </div>
         </div>
 
-        <div className="relative min-h-[420px]">
+        <div className="relative md:min-h-[420px]">
           <img
             src="/media/new_ship/04_tactical_pause.gif"
             alt="Tactical pause gameplay"
-            className="absolute right-0 top-0 w-full max-w-[720px] rounded-[32px] border border-white/25 object-contain"
+            className="block h-auto w-full max-w-[720px] rounded-[32px] border border-white/25 object-contain md:absolute md:right-0 md:top-0"
             loading="lazy"
             decoding="async"
           />
@@ -461,7 +461,7 @@ function InfoBlocks() {
 
 function GameplayBlock() {
   return (
-    <section className="relative overflow-hidden bg-[#0B0F16] py-20">
+    <section className="relative overflow-hidden bg-[#0B0F16] py-10 md:py-20">
       <div className="relative mx-auto max-w-7xl px-6">
 
           {/* верхняя стеклянная плашка */}
@@ -478,27 +478,14 @@ function GameplayBlock() {
             </p>
           </div>
 
-          {/* Корабль слева и GIF справа */}
-          <div className="relative z-10 mt-10 grid grid-cols-1 items-center gap-8 md:grid-cols-[49.5%_minmax(0,1fr)] md:gap-10">
+          {/* На мобильном: корабль, Moral, GIF, Multi-Genre; на десктопе — две колонки */}
+          <div className="relative mt-10 grid grid-cols-1 items-center gap-8 md:grid-cols-[49.5%_minmax(0,1fr)] md:gap-10">
             <img
               src="/media/new_ship/attacker.png"
               alt="Spaceship"
-              className="pointer-events-none h-auto w-[49.5%] max-w-[540px] justify-self-start object-contain md:w-full"
+              className="pointer-events-none relative z-10 h-auto w-[65%] max-w-[540px] justify-self-center object-contain md:col-start-1 md:row-start-1 md:w-full md:justify-self-start"
             />
-            <div className="overflow-hidden rounded-[32px] border border-white/25 bg-white/[0.04]">
-              <img
-                src="/media/new_ship/07_explosion.gif"
-                alt="Explosion gameplay"
-                className="block h-auto w-full"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-          </div>
-
-          {/* нижние тексты */}
-          <div className="relative z-20 mt-10 grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-20">
-            <div>
+            <div className="relative z-20 min-w-0 self-start md:col-start-1 md:row-start-2">
               <h3 className="text-3xl font-bold leading-tight text-white md:text-4xl">
                 Moral<br />
                 and Political Depth
@@ -509,7 +496,17 @@ function GameplayBlock() {
               </p>
             </div>
 
-            <div>
+            <div className="relative z-10 overflow-hidden rounded-[32px] border border-white/25 bg-white/[0.04] md:col-start-2 md:row-start-1">
+              <img
+                src="/media/new_ship/07_explosion.gif"
+                alt="Explosion gameplay"
+                className="block h-auto w-full"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+
+            <div className="relative z-20 min-w-0 self-start md:col-start-2 md:row-start-2">
               <h3 className="text-3xl font-bold leading-tight text-white md:text-4xl">
                 Multi-Genre Gameplay
               </h3>
