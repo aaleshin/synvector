@@ -192,12 +192,12 @@ export default function GameLanding() {
         setMobileOpen={setMobileOpen}
       />
       <Hero />
+      <Media />
       <SocialButtons />
       <InfoBlocks />
       <GameplayBlock />
       <About />
       {/* <Features />  // полностью удалено по запросу */}
-      <Media />
       <FAQ />
       <Newsletter />
       <Footer setShowPrivacy={setShowPrivacy} setShowTerms={setShowTerms} />
