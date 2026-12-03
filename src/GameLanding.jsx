@@ -207,17 +207,17 @@ export default function GameLanding() {
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm">
           <div className="bg-white rounded-2xl p-8 max-w-2xl max-h-[80vh] overflow-y-auto mx-4">
             <div className="flex justify-between items-center mb-6">
-              <h2 className="text-2xl font-bold text-slate-900">Privacy Policy</h2>
+              <h2 className="min-w-0 text-[48px] font-bold leading-tight text-slate-900 [overflow-wrap:anywhere]">Privacy Policy</h2>
               <button onClick={() => setShowPrivacy(false)} className="text-slate-500 hover:text-slate-700 text-2xl">×</button>
             </div>
-            <div className="text-slate-700 space-y-4">
+            <div className="space-y-4 text-[20px] leading-relaxed text-slate-700 [overflow-wrap:anywhere]">
               <p><strong>Last updated:</strong> {new Date().toLocaleDateString()}</p>
               <p>We respect your privacy and are committed to protecting your personal data. This privacy policy explains how we collect, use, and safeguard your information when you visit our website or use our services.</p>
-              <h3 className="text-lg font-semibold text-slate-900">Information We Collect</h3>
+              <h3 className="text-[48px] font-semibold leading-tight text-slate-900">Information We Collect</h3>
               <p>We may collect information you provide directly to us, such as when you create an account, subscribe to our newsletter, or contact us for support.</p>
-              <h3 className="text-lg font-semibold text-slate-900">How We Use Your Information</h3>
+              <h3 className="text-[48px] font-semibold leading-tight text-slate-900">How We Use Your Information</h3>
               <p>We use the information we collect to provide, maintain, and improve our services, communicate with you, and ensure the security of our platform.</p>
-              <h3 className="text-lg font-semibold text-slate-900">Contact Us</h3>
+              <h3 className="text-[48px] font-semibold leading-tight text-slate-900">Contact Us</h3>
               <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:sspacefleetcommander@gmail.com" className="text-blue-600 hover:underline">sspacefleetcommander@gmail.com</a></p>
             </div>
           </div>
@@ -229,19 +229,19 @@ export default function GameLanding() {
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm">
           <div className="bg-white rounded-2xl p-8 max-w-2xl max-h-[80vh] overflow-y-auto mx-4">
             <div className="flex justify-between items-center mb-6">
-              <h2 className="text-2xl font-bold text-slate-900">Terms of Service</h2>
+              <h2 className="min-w-0 text-[48px] font-bold leading-tight text-slate-900 [overflow-wrap:anywhere]">Terms of Service</h2>
               <button onClick={() => setShowTerms(false)} className="text-slate-500 hover:text-slate-700 text-2xl">×</button>
             </div>
-            <div className="text-slate-700 space-y-4">
+            <div className="space-y-4 text-[20px] leading-relaxed text-slate-700 [overflow-wrap:anywhere]">
               <p><strong>Last updated:</strong> {new Date().toLocaleDateString()}</p>
               <p>These Terms of Service govern your use of our website and services. By accessing or using our services, you agree to be bound by these terms.</p>
-              <h3 className="text-lg font-semibold text-slate-900">Acceptance of Terms</h3>
+              <h3 className="text-[48px] font-semibold leading-tight text-slate-900">Acceptance of Terms</h3>
               <p>By accessing and using this website, you accept and agree to be bound by the terms and provision of this agreement.</p>
-              <h3 className="text-lg font-semibold text-slate-900">Use License</h3>
+              <h3 className="text-[48px] font-semibold leading-tight text-slate-900">Use License</h3>
               <p>Permission is granted to temporarily download one copy of the materials on our website for personal, non-commercial transitory viewing only.</p>
-              <h3 className="text-lg font-semibold text-slate-900">Disclaimer</h3>
+              <h3 className="text-[48px] font-semibold leading-tight text-slate-900">Disclaimer</h3>
               <p>The materials on our website are provided on an 'as is' basis. We make no warranties, expressed or implied, and hereby disclaim and negate all other warranties.</p>
-              <h3 className="text-lg font-semibold text-slate-900">Contact Information</h3>
+              <h3 className="text-[48px] font-semibold leading-tight text-slate-900">Contact Information</h3>
               <p>If you have any questions about these Terms of Service, please contact us at <a href="mailto:sspacefleetcommander@gmail.com" className="text-blue-600 hover:underline">sspacefleetcommander@gmail.com</a></p>
             </div>
           </div>
@@ -275,7 +275,7 @@ function Header({ nav, onNav, mobileOpen, setMobileOpen }) {
           <button
             key={n.id}
             onClick={() => onNav(n.id)}
-            className="rounded-xl bg-white/20 px-3 py-1 text-center text-2xl text-white backdrop-blur-md ring-1 ring-white/20 transition hover:bg-white/30 active:scale-95"
+            className="rounded-xl bg-white/20 px-3 py-1 text-center text-[20px] text-white backdrop-blur-md ring-1 ring-white/20 transition hover:bg-white/30 active:scale-95"
           >
             {n.label}
           </button>
@@ -347,7 +347,7 @@ function Hero() {
 
 <div className="relative z-10 mx-auto flex min-h-screen max-w-7xl flex-col px-6 pt-64 pb-4">
   <div className="flex flex-1 flex-col justify-end pb-4">
-          <div className="ml-auto mb-6 max-w-[380px] rounded-2xl bg-black/25 px-5 py-3 text-left text-sm sm:text-xs leading-tight text-white backdrop-blur-md ring-1 ring-white/60">
+          <div className="ml-auto mb-6 max-w-[437px] rounded-2xl bg-black/25 px-5 py-3 text-left text-[16px] leading-relaxed text-white backdrop-blur-md ring-1 ring-white/60">
             Mount & Blade in space - Action 3D RPG with massive battles, tactical pause, customizable fleets and moral contracts.
           </div>
 
@@ -361,7 +361,7 @@ function Hero() {
 
           <a
   href={MEDIA.socials.find((s) => s.label === "Steam")?.href || "https://store.steampowered.com/app/3220640/Synvector/"}
-  className="mx-auto mt-5 inline-flex h-[92px] w-[320px] items-center justify-center bg-contain bg-center bg-no-repeat text-3xl font-bold text-white transition hover:scale-[1.02] active:scale-95"
+  className="mx-auto mt-5 inline-flex h-[92px] w-[320px] items-center justify-center bg-contain bg-center bg-no-repeat text-[20px] font-bold text-white transition hover:scale-[1.02] active:scale-95"
   style={{
     backgroundImage: "url('/media/Rectangle 28.png')"
   }}
@@ -397,11 +397,11 @@ function SocialButtons() {
           <div className="pointer-events-none absolute inset-0 rounded-[42px] bg-gradient-to-r from-[#102626]/70 via-black/10 to-transparent md:rounded-[48px]" />
 
           <div className="relative z-20 max-w-none md:max-w-[560px]">
-            <h2 className="text-4xl font-bold leading-tight text-white md:text-5xl">
+            <h2 className="text-[48px] font-bold leading-tight text-white [overflow-wrap:anywhere]">
               About the game
             </h2>
 
-            <p className="mt-5 text-[17px] leading-relaxed text-white/85 md:text-base md:leading-relaxed">
+            <p className="mt-5 text-[20px] leading-relaxed text-white/85">
               SYNVECTOR is a single-player sci-fi action RPG set in a living galaxy torn by war and political conflict. Pilot your ship in real-time 3D battles, switch between squadron leaders, and use the tactical tablet to direct your fleet. Explore star systems, take on map-based and text-based quests, and shape relations among civilizations and hidden races.
             </p>
           </div>
@@ -427,19 +427,19 @@ function InfoBlocks() {
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-6 md:grid-cols-[0.9fr_1.1fr]">
         <div className="relative z-10 max-w-[560px]">
           <div>
-            <h2 className="text-4xl font-bold text-white md:text-5xl">
+            <h2 className="text-[48px] font-bold leading-tight text-white [overflow-wrap:anywhere]">
               Tactical Fleet Command
             </h2>
-            <p className="mt-4 max-w-[430px] text-sm leading-relaxed text-white/75">
+            <p className="mt-4 max-w-[430px] text-[20px] leading-relaxed text-white/75">
               Pilot your flagship in real-time combat, switch between squadron leaders, and use the tactical tablet to issue movement orders and manage squad behavior.
             </p>
           </div>
 
           <div className="mt-16">
-            <h2 className="text-4xl font-bold text-white md:text-5xl">
+            <h2 className="text-[48px] font-bold leading-tight text-white [overflow-wrap:anywhere]">
               Fleet Customization
             </h2>
-            <p className="mt-4 max-w-[460px] text-sm leading-relaxed text-white/75">
+            <p className="mt-4 max-w-[460px] text-[20px] leading-relaxed text-white/75">
               Manage your inventory, transfer items, and equip your flagships with weapons and modules. Compare equipment and prepare your fleet for the next expedition.
             </p>
           </div>
@@ -466,11 +466,11 @@ function GameplayBlock() {
 
           {/* верхняя стеклянная плашка */}
           <div className="relative z-20 rounded-[32px] border border-white/25 bg-white/[0.04] px-8 py-6 backdrop-blur-md">
-            <h2 className="text-3xl font-bold leading-tight text-white md:text-4xl">
+            <h2 className="text-[48px] font-bold leading-tight text-white [overflow-wrap:anywhere]">
               Real-Time Action & Tactical Pause+RPG
             </h2>
 
-            <p className="mt-4 max-w-[980px] text-sm leading-relaxed text-white/80">
+            <p className="mt-4 max-w-[980px] text-[20px] leading-relaxed text-white/80">
               Engage in fast-paced real-time space battles, where every second
               counts. Use the *active pause* to issue tactical commands, then
               jump right back into the action. Between the fights, explore
@@ -486,12 +486,12 @@ function GameplayBlock() {
               className="pointer-events-none relative z-10 h-auto w-[65%] max-w-[540px] justify-self-center object-contain md:col-start-1 md:row-start-1 md:w-full md:justify-self-start"
             />
             <div className="relative z-20 min-w-0 self-start md:col-start-1 md:row-start-2">
-              <h3 className="text-3xl font-bold leading-tight text-white md:text-4xl">
+              <h3 className="text-[48px] font-bold leading-tight text-white [overflow-wrap:anywhere]">
                 Moral<br />
                 and Political Depth
               </h3>
 
-              <p className="mt-5 max-w-[430px] text-sm leading-relaxed text-white/75">
+              <p className="mt-5 max-w-[430px] text-[20px] leading-relaxed text-white/75">
                 Forget about black-and-white choices. Every decision shifts alliances, sparks rivalries, and shapes the fate of the galaxy. Your actions define the story — and your reputation.
               </p>
             </div>
@@ -507,11 +507,11 @@ function GameplayBlock() {
             </div>
 
             <div className="relative z-20 min-w-0 self-start md:col-start-2 md:row-start-2">
-              <h3 className="text-3xl font-bold leading-tight text-white md:text-4xl">
+              <h3 className="text-[48px] font-bold leading-tight text-white [overflow-wrap:anywhere]">
                 Multi-Genre Gameplay
               </h3>
 
-              <p className="mt-5 max-w-[520px] text-sm leading-relaxed text-white/75">
+              <p className="mt-5 max-w-[520px] text-[20px] leading-relaxed text-white/75">
                 Fight on the front lines, command fleets across star systems, negotiate alliances, and shape the balance of power through your decisions. Synvector combines third-person action combat, tactical squad management, strategic planning, and narrative-driven progression into a single interconnected experience.
               </p>
             </div>
@@ -548,8 +548,8 @@ function InfoRow({ title, text, img, flip }) {
       <div className={`${flip ? "md:order-first" : ""}`}>
         <div className="h-full w-full bg-white px-4 sm:px-6 py-8 sm:py-12 lg:px-20 hover-aurora">
           <div className="mx-auto max-w-3xl">
-            <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold">{title}</h3>
-            <p className="mt-3 text-slate-700 text-base sm:text-lg md:text-xl leading-relaxed">{text}</p>
+            <h3 className="text-[48px] font-bold leading-tight [overflow-wrap:anywhere]">{title}</h3>
+            <p className="mt-3 text-[20px] leading-relaxed text-slate-700">{text}</p>
           </div>
         </div>
       </div>
@@ -579,15 +579,15 @@ function Person({ person }) {
       ) : (
         <div
           aria-hidden="true"
-          className="flex h-[100px] w-[100px] shrink-0 items-center justify-center rounded-full bg-black/20 text-[24px] text-cyan-300"
+          className="flex h-[100px] w-[100px] shrink-0 items-center justify-center rounded-full bg-black/20 text-[20px] text-cyan-300"
         >
           {initials}
         </div>
       )}
-      <div className="mt-2 w-full min-w-0 text-[14px] leading-[20px] text-cyan-300 [overflow-wrap:anywhere]">
+      <div className="mt-2 w-full min-w-0 text-[20px] leading-[28px] text-cyan-300 [overflow-wrap:anywhere]">
         {person.name}
       </div>
-      <div className="mt-1 w-full min-w-0 text-[11.5px] leading-[16px] text-white [overflow-wrap:anywhere]">
+      <div className="mt-1 w-full min-w-0 text-[16px] leading-[24px] text-white [overflow-wrap:anywhere]">
         {person.role}
       </div>
     </div>
@@ -640,11 +640,11 @@ function About() {
 
         {/* ВЕРХНИЙ ТЕКСТ */}
         <div>
-          <h2 className="text-[34px] font-bold leading-[0.95] text-white lg:text-[64px]">
+          <h2 className="text-[48px] font-bold leading-tight text-white [overflow-wrap:anywhere]">
             Experienced team you can trust
           </h2>
 
-          <p className="mt-4 w-full text-sm leading-relaxed text-white/80">
+          <p className="mt-4 w-full text-[20px] leading-relaxed text-white/80">
             Our core team comes from top studios like Wargaming, Playrix,
             Gaya and Ubisoft. With strong backgrounds in both AAA and
             large-scale mobile projects, we combine industry best practices
@@ -654,7 +654,7 @@ function About() {
         </div>
 
         {/* ВСЯ КОМАНДА */}
-        <div className="mt-8 grid grid-cols-2 gap-x-2 gap-y-6 sm:grid-cols-3 sm:gap-x-8 sm:gap-y-14 lg:grid-cols-6">
+        <div className="mt-8 grid grid-cols-2 gap-x-2 gap-y-6 sm:grid-cols-3 sm:gap-6 lg:grid-cols-6">
           {people.map((p) => (
             <Person key={p.name} person={p} />
           ))}
@@ -703,7 +703,7 @@ function Media() {
       }`}
     >
       <div className="mx-auto max-w-5xl px-6">
-        <h2 className="text-center text-4xl font-bold text-white md:text-5xl">
+        <h2 className="text-center text-[48px] font-bold leading-tight text-white [overflow-wrap:anywhere]">
           Watch the Trailer
         </h2>
 
@@ -732,7 +732,7 @@ function Media() {
             href={`https://www.youtube.com/watch?v=${MEDIA.trailerYouTubeId}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-cyan-300 underline underline-offset-4 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300"
+            className="text-[20px] leading-relaxed text-cyan-300 underline underline-offset-4 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300"
           >
             Watch on YouTube
           </a>
@@ -771,17 +771,17 @@ function FAQ() {
 
       <div className="relative mx-auto flex min-h-[620px] max-w-7xl items-center justify-center px-6 md:grid md:grid-cols-[minmax(0,2.4fr)_440px_minmax(0,1fr)]">
         <div className="relative z-10 w-full max-w-[440px] rounded-[34px] border border-white/35 bg-white/[0.06] p-6 backdrop-blur-xl sm:p-8 md:col-start-2">
-          <h2 className="text-5xl font-bold text-white">FAQ</h2>
+          <h2 className="text-[48px] font-bold leading-tight text-white">FAQ</h2>
 
           <div className="mt-8 space-y-7">
             {faqs.map((f, i) => (
               <div key={i} className="space-y-3">
-                <div className="relative w-full max-w-[260px] rounded-md bg-[#8BC4E0] px-5 py-3 text-[13px] text-[#0B0F16]">
+                <div className="relative w-full max-w-[260px] rounded-md bg-[#8BC4E0] px-5 py-3 text-[20px] leading-relaxed text-[#0B0F16]">
                   {f.q}
                   <div className="absolute -bottom-3 left-0 h-0 w-0 border-r-[18px] border-t-[16px] border-r-transparent border-t-[#8BC4E0]" />
                 </div>
 
-                <div className="relative ml-auto w-full max-w-[260px] rounded-md bg-[#95D0AA] px-5 py-3 text-[13px] text-[#0B0F16]">
+                <div className="relative ml-auto w-full max-w-[260px] rounded-md bg-[#95D0AA] px-5 py-3 text-[20px] leading-relaxed text-[#0B0F16]">
                   {f.a}
                   <div className="absolute -bottom-3 right-0 h-0 w-0 border-l-[18px] border-t-[16px] border-l-transparent border-t-[#95D0AA]" />
                 </div>
@@ -804,12 +804,12 @@ function Newsletter() {
       <div className="relative z-10 mx-auto max-w-5xl px-6 text-center">
         
         {/* заголовок */}
-        <h2 className="text-6xl font-light tracking-tight text-white md:text-7xl">
+        <h2 className="text-[48px] font-light leading-tight tracking-tight text-white [overflow-wrap:anywhere]">
           Get Updates
         </h2>
 
         {/* подзаголовок */}
-        <p className="mt-5 text-lg text-white/80">
+        <p className="mt-5 text-[20px] leading-relaxed text-white/80">
           Subscribe for dev logs, betas, and release news.
         </p>
 
@@ -820,12 +820,12 @@ function Newsletter() {
           <input
             type="email"
             placeholder=""
-            className="h-[74px] flex-1 rounded-[22px] bg-[#D9D9D9] px-6 text-2xl text-black outline-none transition"
+            className="h-[74px] min-w-0 flex-1 rounded-[22px] bg-[#D9D9D9] px-6 text-[20px] text-black outline-none transition"
           />
 
           {/* button */}
           <button
-            className="h-[74px] rounded-[22px] bg-[#8BC4E0] px-14 text-2xl font-medium text-black transition hover:brightness-110 active:scale-[0.98]"
+            className="h-[74px] rounded-[22px] bg-[#8BC4E0] px-14 text-[20px] font-medium text-black transition hover:brightness-110 active:scale-[0.98]"
           >
             Subscribe
           </button>
@@ -846,7 +846,7 @@ function Footer({ setShowPrivacy, setShowTerms }) {
           <div className="flex items-center">
             {MEDIA.supportedBy?.length > 0 && (
               <div className="flex items-center gap-2 sm:gap-3">
-                <span className="text-xs sm:text-sm font-medium text-white/90">Supported by</span>
+                <span className="text-[20px] font-medium text-white/90">Supported by</span>
                 <div className="flex items-center gap-2 sm:gap-4">
                   {MEDIA.supportedBy.map((p, i) => (
                     <a
@@ -871,8 +871,8 @@ function Footer({ setShowPrivacy, setShowTerms }) {
 
           {/* Правая часть: кнопки */}
           <div className="flex items-center gap-4 sm:gap-6">
-            <button onClick={() => setShowPrivacy(true)} className="text-sm sm:text-base text-white/80 hover:text-white active:scale-95 transition font-medium">Privacy</button>
-            <button onClick={() => setShowTerms(true)} className="text-sm sm:text-base text-white/80 hover:text-white active:scale-95 transition font-medium">Terms</button>
+            <button onClick={() => setShowPrivacy(true)} className="text-[20px] text-white/80 hover:text-white active:scale-95 transition font-medium">Privacy</button>
+            <button onClick={() => setShowTerms(true)} className="text-[20px] text-white/80 hover:text-white active:scale-95 transition font-medium">Terms</button>
           </div>
         </div>
 
@@ -880,7 +880,7 @@ function Footer({ setShowPrivacy, setShowTerms }) {
         <div className="text-center border-t border-white/10 pt-3">
           <div className="flex items-center justify-center gap-2">
             <img src={MEDIA.logos.footer} alt="Synvector Logo" className="h-5 w-5 object-contain" />
-            <span className="text-sm text-white/70">© {new Date().getFullYear()} NORTH SOULS GAMES</span>
+            <span className="text-[20px] text-white/70">© {new Date().getFullYear()} NORTH SOULS GAMES</span>
           </div>
         </div>
       </div>
