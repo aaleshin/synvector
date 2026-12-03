@@ -608,7 +608,6 @@ function About() {
     { name: "Maksym Novikov", role: "Game designer", img: "/media/Ellipse 15.png" },
     { name: "Maksim Dubrovsky", role: "Game designer", img: "/media/Ellipse 6.png" },
     { name: "Pavel Puzyna", role: "Lead Narrative Designer", img: "/media/Ellipse 30.png" },
-    { name: "Ivan Kalnaus", role: "Project Manager", img: "/media/Ellipse 24.png" },
     { name: "Andrey Shmanatov", role: "Dev Lead / CTO", img: "/media/Ellipse 3.png" },
     { name: "Hanna Patetenka", role: "Developer / UX", img: "/media/Ellipse 8.png" },
     { name: "Aliaksandr Paretski", role: "Developer", img: "/media/Ellipse 18.png" },
@@ -642,12 +641,10 @@ function About() {
         {/* ВЕРХНИЙ ТЕКСТ */}
         <div>
           <h2 className="text-[34px] font-bold leading-[0.95] text-white lg:text-[64px]">
-            Experienced team
-            <br />
-            you can trust
+            Experienced team you can trust
           </h2>
 
-          <p className="mt-6 max-w-[520px] text-sm leading-relaxed text-white/80">
+          <p className="mt-4 w-full text-sm leading-relaxed text-white/80">
             Our core team comes from top studios like Wargaming, Playrix,
             Gaya and Ubisoft. With strong backgrounds in both AAA and
             large-scale mobile projects, we combine industry best practices
@@ -657,7 +654,7 @@ function About() {
         </div>
 
         {/* ВСЯ КОМАНДА */}
-        <div className="mt-12 grid grid-cols-2 gap-x-2 gap-y-6 sm:grid-cols-3 sm:gap-x-8 sm:gap-y-14 lg:grid-cols-6">
+        <div className="mt-8 grid grid-cols-2 gap-x-2 gap-y-6 sm:grid-cols-3 sm:gap-x-8 sm:gap-y-14 lg:grid-cols-6">
           {people.map((p) => (
             <Person key={p.name} person={p} />
           ))}
